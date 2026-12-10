@@ -16,7 +16,7 @@ launches:
     url: 'https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/'
   - year: 2026
     title: 'Cloud playtime packs'
-    url: 'https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/'
+    url: 'https://news.xbox.com/en-us/2026/10/21/cloud-playtime-now-available-to-test-with-xbox-insiders/'
   - year: 2026
     title: 'Xbox Game Pass Ultimate price update'
     url: 'https://news.xbox.com/en-us/2026/04/21/xbox-game-pass-update/'
