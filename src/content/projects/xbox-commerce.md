@@ -9,6 +9,15 @@ order: 1
 type: work
 launches:
   - year: 2026
+    title: 'Copilot Credits for Cowork (preview) + Code (coming soon)'
+    url: 'https://support.microsoft.com/en-us/microsoft-365-copilot/understand-copilot-credits-microsoft-365'
+  - year: 2026
+    title: 'GTA VI on Xbox Cloud Gaming'
+    url: 'https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19/'
+  - year: 2026
+    title: 'Cloud playtime packs'
+    url: 'https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/'
+  - year: 2026
     title: 'Xbox Game Pass Ultimate price update'
     url: 'https://news.xbox.com/en-us/2026/04/21/xbox-game-pass-update/'
   - year: 2025
@@ -36,4 +45,4 @@ launches:
     url: 'https://twistedvoxel.com/xbox-store-blocking-purchases-for-false-account-regions/'
 ---
 
-Own commerce experiences shipped to hundreds of millions to over a billion unique Microsoft consumer customers. Recent ships include the introduction of Xbox Game Pass Standard (now Premium), Fortnite Crew joining Xbox Game Pass Ultimate, the Ask-a-Parent flow for kids requesting subscriptions, region-based fraud remediation, and the Recurring Discounts capability powering discounted subscription renewals across a set number of cycles.
+Own commerce experiences shipped to hundreds of millions to over a billion unique Microsoft consumer customers. Recent ships include Cloud playtime packs supporting GTA VI cloud streaming, Copilot Credits for Cowork and Code, the introduction of Xbox Game Pass Standard (now Premium), Fortnite Crew joining Xbox Game Pass Ultimate, the Ask-a-Parent flow for kids requesting subscriptions, region-based fraud remediation, and the Recurring Discounts capability powering discounted subscription renewals across a set number of cycles.
